@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="keywords" content="Python, Machine Learning, Computer Vision, Deep Learning, RPA, UiPath, Blue Prism, Power Automate, OCR, OpenCV, PyTorch, Data Science, Data Engineering, Automation Developer, AI Engineer, TU Dresden, CMS Visual Computing, NLP, FastAPI">
+  <title>Rajshekar Hiremath – AI & Automation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Rajshekar Hiremath</h1>
+      <p class="subtitle">
+        Working Student &amp; AI / Automation Engineer in Training
+      </p>
+      <p class="tagline">
+        5+ years building Python &amp; RPA workflows • M.Sc. CMS (Visual Computing), TU Dresden
+      </p>
+      <div class="hero-links">
+        <a href="https://www.linkedin.com/in/rajshekar-hiremath-00049417a/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/Rajshekar21hire" target="_blank">GitHub</a>
+        <a href="#ai-tool">Try my AI Skill Match Tool</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a former Senior Automation Developer at Barclays (5 years), now pursuing my
+        M.Sc. in Computational Modeling &amp; Simulation (Visual Computing track) at TU Dresden.
+        I enjoy building data-driven automation: Python, RPA (UiPath/Blue Prism/Power Automate),
+        OCR pipelines, and ML for computer vision.
+      </p>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Selected Projects</h2>
+      <ul class="project-list">
+        <li>
+          <h3>Intelligent Email Automation (Python + RPA)</h3>
+          <p>
+            Classified and routed high-volume emails using NLP, integrated with UiPath workflows
+            for automated responses and downstream processing.
+          </p>
+        </li>
+        <li>
+          <h3>OCR-Based Financial Document Processing</h3>
+          <p>
+            Built an OCR pipeline (OpenCV + Tesseract/Decipher) to extract transaction data
+            from semi-structured documents with ~95% accuracy.
+          </p>
+        </li>
+        <li>
+          <h3>YOLO-based Pothole Detection (Published)</h3>
+          <p>
+            Trained an object detection model to recognize road potholes with GPS-tagged images;
+            published in Springer ICT4SD 2020.
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 🧠 AI FEATURE SECTION -->
+    <section class="section ai-tool" id="ai-tool">
+      <h2>AI Skill Match Analyzer</h2>
+      <p>
+        Paste any job description below. This tool will estimate how well my skills align
+        with the role and highlight the matching skills.
+      </p>
+
+      <label for="jd-input" class="label">Job Description</label>
+      <textarea id="jd-input" placeholder="Paste the job description here..."></textarea>
+
+      <button id="analyze-btn">Analyze Match</button>
+
+      <div id="result" class="result hidden">
+        <h3>Match Result</h3>
+        <p id="score"></p>
+        <p><strong>Matched skills:</strong> <span id="matched-skills"></span></p>
+	<p><strong>Additional skills I offer (not mentioned in the JD):</strong> <span id="missing-skills"></span></p>
+
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>
+        Interested in working together? Feel free to reach out via
+        <a href="mailto:rajshekar2198@gmail.com">rajshekar2198@gmail.com</a>
+        or connect on LinkedIn.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Rajshekar Hiremath</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
